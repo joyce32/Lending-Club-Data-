@@ -1,0 +1,242 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data loans;
+5          	infile datalines dlm=' ,' firstobs=2 dsd;
+6          	input loan_amnt
+7                    funded_amnt
+8                    term :$20.
+9                    int_rate
+10                   installments
+11                   grade :$20.
+12                   homeownership :$20.
+13                   annualinc
+14                   loan_status :$20.
+15                   purpose :$20. ;
+16         datalines;
+90         ;
+91         run;
+
+NOTE: The data set WORK.LOANS has 72 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+92
+93         /* tabulation of loan amount means, standard deviations, and counts by loan grade */
+94         proc tabulate data=loans;
+95           class grade;
+96           var loan_amnt;
+97           table grade,
+98                 loan_amnt*(mean std n);
+99         run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+100
+101        /* tabulation of loan amount means, standard deviations, and counts by homeownership type */
+102        proc tabulate data=loans;
+103          class homeownership;
+104          var loan_amnt;
+105          table homeownership,
+106                loan_amnt*(mean std n);
+107        run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+108
+109        /* tabulation of loan amount means, standard deviations, and counts by loan purpose */
+110        proc tabulate data=loans;
+111          class purpose;
+112          var loan_amnt;
+113          table purpose,
+114                loan_amnt*(mean std n);
+115        run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+116
+117        /* tabulation of loan amount means, standard deviations, and counts by loan term */
+118        proc tabulate data=loans;
+119          class term;
+120          var loan_amnt;
+121          table term,
+122                loan_amnt*(mean std n);
+123        run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+124
+125        /* one-way ANOVA with only grade main effect */
+126        proc anova data=loans;
+127        	class grade;
+128        	model loan_amnt = grade;
+129        run;
+130
+131        /* one-way ANOVA with only homeownership main effect */
+132        proc anova data=loans;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+133        	class homeownership;
+134        	model loan_amnt = homeownership;
+135        run;
+136
+137        /* one-way ANOVA with only purpose main effect */
+138        proc anova data=loans;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+139        	class purpose;
+140        	model loan_amnt = purpose;
+141        run;
+142
+143        /* one-way ANOVA with only term main effect */
+144        proc anova data=loans;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+145        	class term;
+146        	model loan_amnt = term;
+147        run;
+148
+149        /* 2-way ANOVA testing all combinations */
+150        proc glm data=loans;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+151        	class grade homeownership;
+152        	model loan_amnt = grade homeownership;
+153        run;
+154
+155        proc glm data=loans;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+156        	class grade purpose;
+157        	model loan_amnt = grade purpose;
+158        run;
+159
+160        proc glm data=loans;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+161        	class grade term;
+162        	model loan_amnt = grade term;
+163        run;
+164
+165        proc glm data=loans;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+166        	class homeownership purpose;
+167        	model loan_amnt = homeownership purpose;
+168        run;
+169
+170        proc glm data=loans;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+171        	class homeownership term;
+172        	model loan_amnt = homeownership term;
+173        run;
+174
+175        proc glm data=loans;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+176        	class purpose term;
+177        	model loan_amnt = purpose term;
+178        run;
+179
+180        /* 4-way ANOVA, testing different orders */
+181        proc glm data=loans;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+182        	class grade homeownership purpose term;
+183        	model loan_amnt = grade homeownership purpose term/ss1 ss3;
+184        run;
+185        proc glm data=loans;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+186        	class grade homeownership purpose term;
+187        	model loan_amnt = homeownership purpose term grade/ss1 ss3;
+188        run;
+189        proc glm data=loans;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+190        	class grade homeownership purpose term;
+191        	model loan_amnt = purpose homeownership grade term/ss1 ss3;
+192        run;
+193        proc glm data=loans;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+194        	class grade homeownership purpose term;
+195        	model loan_amnt = term grade purpose homeownership/ss1 ss3;
+196        run;
+197
+198        /* 4-way ANOVA w/ lsmeans */
+199        proc glm data=loans;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+200        	class grade homeownership purpose term;
+201        	model loan_amnt = grade homeownership purpose term;
+202        	lsmeans grade/pdiff=all cl;
+203        	lsmeans homeownership/pdiff=all cl;
+204        	lsmeans purpose/pdiff=all cl;
+205        	lsmeans term/pdiff=all cl;
+206        run;
+207
+208
+NOTE: PROC GLM integrated the Dunnett and Tukey probabilities by composite 20-point Gauss-Legendre rules. SAS 9.4
+      integrates them by its own numerical rule. Results can differ from SAS 9.4 in the trailing digits. JNUMERIC=SAS94
+      uses the documented SAS 9.4 method, or the closest reconstruction of it, for the Dunnett and Tukey probabilities;
+      this has not been confirmed against SAS 9.4 output.
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           1.33 seconds
+      cpu time            1.33 seconds
+      
+

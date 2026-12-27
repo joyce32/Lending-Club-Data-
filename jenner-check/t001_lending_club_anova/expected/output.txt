@@ -1,0 +1,851 @@
+                                                   The Jenner System               07:36 Sunday, December 27, 2026     1
+
+                         ---------------------------------------------------------------------
+                         |                            |              loan_amnt               |
+                         |                            |--------------------------------------|
+                         |                            |    Mean    |    Std     |     N      |
+                         |----------------------------+------------+------------+------------|
+                         |grade                       |            |            |            |
+                         |----------------------------|            |            |            |
+                         |A                           |    11872.73|     2612.31|       11.00|
+                         |----------------------------+------------+------------+------------|
+                         |B                           |    13120.00|     4616.35|       10.00|
+                         |----------------------------+------------+------------+------------|
+                         |C                           |    11830.00|     3743.75|       10.00|
+                         |----------------------------+------------+------------+------------|
+                         |D                           |    12163.64|     3130.58|       11.00|
+                         |----------------------------+------------+------------+------------|
+                         |E                           |    11690.00|     3335.15|       10.00|
+                         |----------------------------+------------+------------+------------|
+                         |F                           |    11100.00|     4332.05|       10.00|
+                         |----------------------------+------------+------------+------------|
+                         |G                           |    11960.00|     3413.76|       10.00|
+                         ---------------------------------------------------------------------
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026     2
+
+                         ---------------------------------------------------------------------
+                         |                            |              loan_amnt               |
+                         |                            |--------------------------------------|
+                         |                            |    Mean    |    Std     |     N      |
+                         |----------------------------+------------+------------+------------|
+                         |homeownership               |            |            |            |
+                         |----------------------------|            |            |            |
+                         |MORTGAGE                    |    11188.89|     3799.67|       18.00|
+                         |----------------------------+------------+------------+------------|
+                         |OWN                         |    10372.22|     3459.99|       18.00|
+                         |----------------------------+------------+------------+------------|
+                         |RENT                        |    13147.22|     3045.32|       36.00|
+                         ---------------------------------------------------------------------
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026     3
+
+                         ---------------------------------------------------------------------
+                         |                            |              loan_amnt               |
+                         |                            |--------------------------------------|
+                         |                            |    Mean    |    Std     |     N      |
+                         |----------------------------+------------+------------+------------|
+                         |purpose                     |            |            |            |
+                         |----------------------------|            |            |            |
+                         |car                         |    12178.57|     3538.62|       14.00|
+                         |----------------------------+------------+------------+------------|
+                         |credit_card                 |    13140.00|     3093.96|       15.00|
+                         |----------------------------+------------+------------+------------|
+                         |debt_consolidation          |    10607.14|     3264.37|       14.00|
+                         |----------------------------+------------+------------+------------|
+                         |home_improvement            |    11114.29|     4244.61|       14.00|
+                         |----------------------------+------------+------------+------------|
+                         |other                       |    12646.67|     3235.49|       15.00|
+                         ---------------------------------------------------------------------
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026     4
+
+                         ---------------------------------------------------------------------
+                         |                            |              loan_amnt               |
+                         |                            |--------------------------------------|
+                         |                            |    Mean    |    Std     |     N      |
+                         |----------------------------+------------+------------+------------|
+                         |term                        |            |            |            |
+                         |----------------------------|            |            |            |
+                         |36months                    |    12568.42|     3569.02|       38.00|
+                         |----------------------------+------------+------------+------------|
+                         |60months                    |    11288.24|     3391.86|       34.00|
+                         ---------------------------------------------------------------------
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026     5
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information     
+
+                                           Class       Levels  Values       
+                                           --------  --------  -------------
+                                           grade            7  A B C D E F G
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+                                             Dependent Variable: loan_amnt
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    grade                    6   22288838.3838    3714806.3973       0.28     0.9438
+                    Error                   65  858077272.7273   13201188.8112
+                    Corrected Total         71  880366111.1111
+
+                                R-Square: 0.0253  Root MSE: 3633.3440  Mean: 11963.8889
+
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026     6
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information          
+
+                                       Class            Levels  Values           
+                                       -------------  --------  -----------------
+                                       homeownership         3  MORTGAGE OWN RENT
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+                                             Dependent Variable: loan_amnt
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    homeownership            2  106822500.0000   53411250.0000       4.76     0.0115
+                    Error                   69  773543611.1111   11210776.9726
+                    Corrected Total         71  880366111.1111
+
+                                R-Square: 0.1213  Root MSE: 3348.2498  Mean: 11963.8889
+
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026     7
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                           
+
+                     Class       Levels  Values                                                   
+                     --------  --------  ---------------------------------------------------------
+                     purpose          5  car credit_card debt_consolidation home_improvement other
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+                                             Dependent Variable: loan_amnt
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    purpose                  4   64262777.7778   16065694.4444       1.32     0.2719
+                    Error                   67  816103333.3333   12180646.7662
+                    Corrected Total         71  880366111.1111
+
+                                R-Square: 0.0730  Root MSE: 3490.0783  Mean: 11963.8889
+
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026     8
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information       
+
+                                         Class       Levels  Values           
+                                         --------  --------  -----------------
+                                         term             2  36months 60months
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+                                             Dependent Variable: loan_amnt
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    term                     1   29408711.7303   29408711.7303       2.42     0.1244
+                    Error                   70  850957399.3808   12156534.2769
+                    Corrected Total         71  880366111.1111
+
+                                R-Square: 0.0334  Root MSE: 3486.6222  Mean: 11963.8889
+
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026     9
+
+                                                   The GLM Procedure
+                                                Class Level Information          
+
+                                       Class            Levels  Values           
+                                       -------------  --------  -----------------
+                                       grade                 7  A B C D E F G    
+                                       homeownership         3  MORTGAGE OWN RENT
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    10
+
+                                                   The GLM Procedure
+                                             Dependent Variable: loan_amnt                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   8  132742804.3   16592850.5      1.40    0.2148
+                        Error                  63  747623306.8   11867036.6                    
+                        Corrected Total        71  880366111.1                                 
+
+                                     R-Square  Coeff Var  Root MSE  loan_amnt Mean
+                                     --------  ---------  --------  --------------
+                                     0.150781   28.79379  3444.857        11963.89
+
+                         Source               DF    Type I SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         grade                 6   22288838.4    3714806.4      0.31    0.9279
+                         homeownership         2  110453965.9   55226982.9      4.65    0.0130
+
+                         Source               DF  Type III SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         grade                 6   25920304.3    4320050.7      0.36    0.8990
+                         homeownership         2  110453965.9   55226982.9      4.65    0.0130
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    11
+
+                                                   The GLM Procedure
+                                                Class Level Information                           
+
+                     Class       Levels  Values                                                   
+                     --------  --------  ---------------------------------------------------------
+                     grade            7  A B C D E F G                                            
+                     purpose          5  car credit_card debt_consolidation home_improvement other
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    12
+
+                                                   The GLM Procedure
+                                             Dependent Variable: loan_amnt                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  10   87408624.6    8740862.5      0.67    0.7454
+                        Error                  61  792957486.5   12999303.1                    
+                        Corrected Total        71  880366111.1                                 
+
+                                     R-Square  Coeff Var  Root MSE  loan_amnt Mean
+                                     --------  ---------  --------  --------------
+                                     0.099287   30.13614  3605.455        11963.89
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            grade            6  22288838.38   3714806.40      0.29    0.9415
+                            purpose          4  65119786.22  16279946.56      1.25    0.2985
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            grade            6  23145846.83   3857641.14      0.30    0.9362
+                            purpose          4  65119786.22  16279946.56      1.25    0.2985
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    13
+
+                                                   The GLM Procedure
+                                                Class Level Information       
+
+                                         Class       Levels  Values           
+                                         --------  --------  -----------------
+                                         grade            7  A B C D E F G    
+                                         term             2  36months 60months
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    14
+
+                                                   The GLM Procedure
+                                             Dependent Variable: loan_amnt                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   7   51281649.7    7325950.0      0.57    0.7811
+                        Error                  64  829084461.4   12954444.7                    
+                        Corrected Total        71  880366111.1                                 
+
+                                     R-Square  Coeff Var  Root MSE  loan_amnt Mean
+                                     --------  ---------  --------  --------------
+                                     0.058250   30.08410  3599.228        11963.89
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            grade            6  22288838.38   3714806.40      0.29    0.9412
+                            term             1  28992811.33  28992811.33      2.24    0.1396
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            grade            6  21872937.98   3645489.66      0.28    0.9437
+                            term             1  28992811.33  28992811.33      2.24    0.1396
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    15
+
+                                                   The GLM Procedure
+                                                Class Level Information                              
+
+                   Class            Levels  Values                                                   
+                   -------------  --------  ---------------------------------------------------------
+                   homeownership         3  MORTGAGE OWN RENT                                        
+                   purpose               5  car credit_card debt_consolidation home_improvement other
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    16
+
+                                                   The GLM Procedure
+                                             Dependent Variable: loan_amnt                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   6  183031894.1   30505315.7      2.84    0.0161
+                        Error                  65  697334217.0   10728218.7                    
+                        Corrected Total        71  880366111.1                                 
+
+                                     R-Square  Coeff Var  Root MSE  loan_amnt Mean
+                                     --------  ---------  --------  --------------
+                                     0.207904   27.37735  3275.396        11963.89
+
+                         Source               DF    Type I SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         homeownership         2  106822500.0   53411250.0      4.98    0.0097
+                         purpose               4   76209394.1   19052348.5      1.78    0.1444
+
+                         Source               DF  Type III SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         homeownership         2  118769116.4   59384558.2      5.54    0.0060
+                         purpose               4   76209394.1   19052348.5      1.78    0.1444
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    17
+
+                                                   The GLM Procedure
+                                                Class Level Information          
+
+                                       Class            Levels  Values           
+                                       -------------  --------  -----------------
+                                       homeownership         3  MORTGAGE OWN RENT
+                                       term                  2  36months 60months
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    18
+
+                                                   The GLM Procedure
+                                             Dependent Variable: loan_amnt                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3  135173542.1   45057847.4      4.11    0.0097
+                        Error                  68  745192569.0   10958714.3                    
+                        Corrected Total        71  880366111.1                                 
+
+                                     R-Square  Coeff Var  Root MSE  loan_amnt Mean
+                                     --------  ---------  --------  --------------
+                                     0.153542   27.66989  3310.395        11963.89
+
+                         Source               DF    Type I SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         homeownership         2  106822500.0   53411250.0      4.87    0.0105
+                         term                  1   28351042.1   28351042.1      2.59    0.1124
+
+                         Source               DF  Type III SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         homeownership         2  105764830.4   52882415.2      4.83    0.0110
+                         term                  1   28351042.1   28351042.1      2.59    0.1124
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    19
+
+                                                   The GLM Procedure
+                                                Class Level Information                           
+
+                     Class       Levels  Values                                                   
+                     --------  --------  ---------------------------------------------------------
+                     purpose          5  car credit_card debt_consolidation home_improvement other
+                     term             2  36months 60months                                        
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    20
+
+                                                   The GLM Procedure
+                                             Dependent Variable: loan_amnt                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   5  100859943.8   20171988.8      1.71    0.1450
+                        Error                  66  779506167.3   11810699.5                    
+                        Corrected Total        71  880366111.1                                 
+
+                                     R-Square  Coeff Var  Root MSE  loan_amnt Mean
+                                     --------  ---------  --------  --------------
+                                     0.114566   28.72536  3436.670        11963.89
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            purpose          4  64262777.78  16065694.44      1.36    0.2573
+                            term             1  36597166.05  36597166.05      3.10    0.0830
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            purpose          4  71451232.10  17862808.02      1.51    0.2087
+                            term             1  36597166.05  36597166.05      3.10    0.0830
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    21
+
+                                                   The GLM Procedure
+                                                Class Level Information                              
+
+                   Class            Levels  Values                                                   
+                   -------------  --------  ---------------------------------------------------------
+                   grade                 7  A B C D E F G                                            
+                   homeownership         3  MORTGAGE OWN RENT                                        
+                   purpose               5  car credit_card debt_consolidation home_improvement other
+                   term                  2  36months 60months                                        
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    22
+
+                                                   The GLM Procedure
+                                             Dependent Variable: loan_amnt                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  13  246316720.8   18947440.1      1.73    0.0779
+                        Error                  58  634049390.3   10931886.0                    
+                        Corrected Total        71  880366111.1                                 
+
+                                     R-Square  Coeff Var  Root MSE  loan_amnt Mean
+                                     --------  ---------  --------  --------------
+                                     0.279789   27.63600  3306.340        11963.89
+
+                         Source               DF    Type I SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         grade                 6   22288838.4    3714806.4      0.34    0.9130
+                         homeownership         2  110453965.9   55226982.9      5.05    0.0095
+                         purpose               4   79304632.9   19826158.2      1.81    0.1385
+                         term                  1   34269283.5   34269283.5      3.13    0.0819
+
+                         Source               DF  Type III SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         grade                 6   27683764.7    4613960.8      0.42    0.8614
+                         homeownership         2  120636874.1   60318437.0      5.52    0.0064
+                         purpose               4   87974848.3   21993712.1      2.01    0.1047
+                         term                  1   34269283.5   34269283.5      3.13    0.0819
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    23
+
+                                                   The GLM Procedure
+                                                Class Level Information                              
+
+                   Class            Levels  Values                                                   
+                   -------------  --------  ---------------------------------------------------------
+                   grade                 7  A B C D E F G                                            
+                   homeownership         3  MORTGAGE OWN RENT                                        
+                   purpose               5  car credit_card debt_consolidation home_improvement other
+                   term                  2  36months 60months                                        
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    24
+
+                                                   The GLM Procedure
+                                             Dependent Variable: loan_amnt                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  13  246316720.8   18947440.1      1.73    0.0779
+                        Error                  58  634049390.3   10931886.0                    
+                        Corrected Total        71  880366111.1                                 
+
+                                     R-Square  Coeff Var  Root MSE  loan_amnt Mean
+                                     --------  ---------  --------  --------------
+                                     0.279789   27.63600  3306.340        11963.89
+
+                         Source               DF    Type I SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         homeownership         2  106822500.0   53411250.0      4.89    0.0109
+                         purpose               4   76209394.1   19052348.5      1.74    0.1529
+                         term                  1   35601061.9   35601061.9      3.26    0.0763
+                         grade                 6   27683764.7    4613960.8      0.42    0.8614
+
+                         Source               DF  Type III SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         homeownership         2  120636874.1   60318437.0      5.52    0.0064
+                         purpose               4   87974848.3   21993712.1      2.01    0.1047
+                         term                  1   34269283.5   34269283.5      3.13    0.0819
+                         grade                 6   27683764.7    4613960.8      0.42    0.8614
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    25
+
+                                                   The GLM Procedure
+                                                Class Level Information                              
+
+                   Class            Levels  Values                                                   
+                   -------------  --------  ---------------------------------------------------------
+                   grade                 7  A B C D E F G                                            
+                   homeownership         3  MORTGAGE OWN RENT                                        
+                   purpose               5  car credit_card debt_consolidation home_improvement other
+                   term                  2  36months 60months                                        
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    26
+
+                                                   The GLM Procedure
+                                             Dependent Variable: loan_amnt                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  13  246316720.8   18947440.1      1.73    0.0779
+                        Error                  58  634049390.3   10931886.0                    
+                        Corrected Total        71  880366111.1                                 
+
+                                     R-Square  Coeff Var  Root MSE  loan_amnt Mean
+                                     --------  ---------  --------  --------------
+                                     0.279789   27.63600  3306.340        11963.89
+
+                         Source               DF    Type I SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         purpose               4   64262777.8   16065694.4      1.47    0.2232
+                         homeownership         2  118769116.4   59384558.2      5.43    0.0069
+                         grade                 6   29015543.1    4835923.8      0.44    0.8474
+                         term                  1   34269283.5   34269283.5      3.13    0.0819
+
+                         Source               DF  Type III SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         purpose               4   87974848.3   21993712.1      2.01    0.1047
+                         homeownership         2  120636874.1   60318437.0      5.52    0.0064
+                         grade                 6   27683764.7    4613960.8      0.42    0.8614
+                         term                  1   34269283.5   34269283.5      3.13    0.0819
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    27
+
+                                                   The GLM Procedure
+                                                Class Level Information                              
+
+                   Class            Levels  Values                                                   
+                   -------------  --------  ---------------------------------------------------------
+                   grade                 7  A B C D E F G                                            
+                   homeownership         3  MORTGAGE OWN RENT                                        
+                   purpose               5  car credit_card debt_consolidation home_improvement other
+                   term                  2  36months 60months                                        
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    28
+
+                                                   The GLM Procedure
+                                             Dependent Variable: loan_amnt                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  13  246316720.8   18947440.1      1.73    0.0779
+                        Error                  58  634049390.3   10931886.0                    
+                        Corrected Total        71  880366111.1                                 
+
+                                     R-Square  Coeff Var  Root MSE  loan_amnt Mean
+                                     --------  ---------  --------  --------------
+                                     0.279789   27.63600  3306.340        11963.89
+
+                         Source               DF    Type I SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         term                  1   29408711.7   29408711.7      2.69    0.1064
+                         grade                 6   21872938.0    3645489.7      0.33    0.9165
+                         purpose               4   74398197.0   18599549.2      1.70    0.1620
+                         homeownership         2  120636874.1   60318437.0      5.52    0.0064
+
+                         Source               DF  Type III SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         term                  1   34269283.5   34269283.5      3.13    0.0819
+                         grade                 6   27683764.7    4613960.8      0.42    0.8614
+                         purpose               4   87974848.3   21993712.1      2.01    0.1047
+                         homeownership         2  120636874.1   60318437.0      5.52    0.0064
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    29
+
+                                                   The GLM Procedure
+                                                Class Level Information                              
+
+                   Class            Levels  Values                                                   
+                   -------------  --------  ---------------------------------------------------------
+                   grade                 7  A B C D E F G                                            
+                   homeownership         3  MORTGAGE OWN RENT                                        
+                   purpose               5  car credit_card debt_consolidation home_improvement other
+                   term                  2  36months 60months                                        
+
+                                         Number of Observations Read        72
+                                         Number of Observations Used        72
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    30
+
+                                                   The GLM Procedure
+                                             Dependent Variable: loan_amnt                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  13  246316720.8   18947440.1      1.73    0.0779
+                        Error                  58  634049390.3   10931886.0                    
+                        Corrected Total        71  880366111.1                                 
+
+                                     R-Square  Coeff Var  Root MSE  loan_amnt Mean
+                                     --------  ---------  --------  --------------
+                                     0.279789   27.63600  3306.340        11963.89
+
+                         Source               DF    Type I SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         grade                 6   22288838.4    3714806.4      0.34    0.9130
+                         homeownership         2  110453965.9   55226982.9      5.05    0.0095
+                         purpose               4   79304632.9   19826158.2      1.81    0.1385
+                         term                  1   34269283.5   34269283.5      3.13    0.0819
+
+                         Source               DF  Type III SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         grade                 6   27683764.7    4613960.8      0.42    0.8614
+                         homeownership         2  120636874.1   60318437.0      5.52    0.0064
+                         purpose               4   87974848.3   21993712.1      2.01    0.1047
+                         term                  1   34269283.5   34269283.5      3.13    0.0819
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    31
+
+                                                   The GLM Procedure
+                                           Least Squares Means         
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                                                 LSMEAN
+                                   grade     loan_amnt LSMEAN    Number
+                                   --------  ----------------  --------
+                                   A               11560.5622         1
+                                   B               12344.5479         2
+                                   C               11375.9067         3
+                                   D               11942.6997         4
+                                   E               10947.4719         5
+                                   F               10236.9960         6
+                                   G               11878.2381         7
+
+                                          Least Squares Means for effect grade                     
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)                     
+                                                                              
+                                             Dependent Variable: loan_amnt                         
+
+                     i/j              1         2         3         4         5         6         7
+                     --------  --------  --------  --------  --------  --------  --------  --------
+                     1                     0.9982    1.0000    1.0000    0.9996    0.9746    1.0000
+                     2           0.9982              0.9948    1.0000    0.9717    0.8237    0.9999
+                     3           1.0000    0.9948              0.9997    1.0000    0.9904    0.9999
+                     4           1.0000    1.0000    0.9997              0.9931    0.9167    1.0000
+                     5           0.9996    0.9717    1.0000    0.9931              0.9991    0.9966
+                     6           0.9746    0.8237    0.9904    0.9167    0.9991              0.9288
+                     7           1.0000    0.9999    0.9999    1.0000    0.9966    0.9288          
+
+                                  grade     loan_amnt LSMEAN   95% Confidence Limits  
+                                  --------  ----------------  -----------  -----------
+                                  A              11560.56218   9502.19255  13618.93181
+                                  B              12344.54795  10160.14650  14528.94940
+                                  C              11375.90674   9192.47897  13559.33451
+                                  D              11942.69969   9842.88564  14042.51374
+                                  E              10947.47187   8754.96025  13139.98350
+                                  F              10236.99604   8046.02457  12427.96751
+                                  G              11878.23813   9710.05333  14046.42293
+
+                                         Least Squares Means for Effect grade            
+
+                                                    Difference      Simultaneous 95%
+                                                       Between    Confidence Limits for
+                                     i         j         Means     LSMean(i)-LSMean(j)
+                              --------  --------  ------------  ------------  -----------
+                                     1         2   -783.985768  -5271.815279  3703.843742
+                                     1         3    184.655439  -4380.879963  4750.190841
+                                     1         4   -382.137514  -4928.071333  4163.796305
+                                     1         5    613.090307  -4020.207941  5246.388554
+                                     1         6   1323.566143  -3285.869348  5933.001634
+                                     1         7   -317.675954  -4824.005493  4188.653585
+                                     2         3    968.641207  -3593.805300  5531.087714
+                                     2         4    401.848255  -4268.336813  5072.033322
+                                     2         5   1397.076075  -3364.436292  6158.588442
+                                     2         6   2107.551911  -2649.593736  6864.697558
+                                     2         7    466.309814  -4247.877445  5180.497074
+                                     3         4   -566.792953  -5134.321443  4000.735537
+                                     3         5    428.434868  -4284.881067  5141.750802
+                                     3         6   1138.910704  -3651.661868  5929.483276
+                                     3         7   -502.331393  -5279.499925  4274.837139
+                                     4         5    995.227820  -3459.609196  5450.064837
+                                     4         6   1705.703657  -2911.260239  6322.667552
+                                     4         7     64.461560  -4628.493152  4757.416272
+                                     5         6    710.475836  -3904.141536  5325.093209
+                                     5         7   -930.766260  -5665.414362  3803.881841
+                                     6         7  -1641.242097  -6243.206910  2960.722716
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    32
+
+                                                   The GLM Procedure
+                                              Least Squares Means           
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                                                      LSMEAN
+                                   homeownership  loan_amnt LSMEAN    Number
+                                   -------------  ----------------  --------
+                                   MORTGAGE             11282.6565         1
+                                   OWN                  10012.2950         2
+                                   RENT                 13113.5154         3
+
+                                      Least Squares Means for effect homeownership
+                                       Pr > |t| for H0: LSMean(i)=LSMean(j) 
+                                      
+                                          Dependent Variable: loan_amnt     
+
+                                      i/j              1         2         3
+                                      --------  --------  --------  --------
+                                      1                     0.5055    0.1544
+                                      2           0.5055              0.0063
+                                      3           0.1544    0.0063          
+
+                               homeownership  loan_amnt LSMEAN   95% Confidence Limits  
+                               -------------  ----------------  -----------  -----------
+                               MORTGAGE            11282.65647   9695.75736  12869.55557
+                               OWN                 10012.29495   8422.33406  11602.25584
+                               RENT                13113.51541  11998.94771  14228.08310
+
+                                     Least Squares Means for Effect homeownership        
+
+                                                    Difference      Simultaneous 95%
+                                                       Between    Confidence Limits for
+                                     i         j         Means     LSMean(i)-LSMean(j)
+                              --------  --------  ------------  ------------  -----------
+                                     1         2   1270.361512  -1456.750878  3997.473901
+                                     1         3  -1830.858942  -4176.620890   514.903005
+                                     2         3  -3101.220454  -5433.972079  -768.468829
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    33
+
+                                                   The GLM Procedure
+                                                Least Squares Means              
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                                                           LSMEAN
+                                   purpose             loan_amnt LSMEAN    Number
+                                   ------------------  ----------------  --------
+                                   car                       11493.8980         1
+                                   credit_card               12849.7661         2
+                                   debt_consolidation        10193.9551         3
+                                   home_improvement          10227.1126         4
+                                   other                     12582.7129         5
+
+                                         Least Squares Means for effect purpose          
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)           
+                                                          
+                                             Dependent Variable: loan_amnt               
+
+                               i/j              1         2         3         4         5
+                               --------  --------  --------  --------  --------  --------
+                               1                     0.8358    0.8707    0.8644    0.9136
+                               2           0.8358              0.2324    0.2482    0.9995
+                               3           0.8707    0.2324              1.0000    0.3494
+                               4           0.8644    0.2482    1.0000              0.3864
+                               5           0.9136    0.9995    0.3494    0.3864          
+
+                             purpose             loan_amnt LSMEAN   95% Confidence Limits  
+                             ------------------  ----------------  -----------  -----------
+                             car                      11493.89804   9619.72500  13368.07109
+                             credit_card              12849.76612  11084.75090  14614.78134
+                             debt_consolidation       10193.95509   8299.60913  12088.30106
+                             home_improvement         10227.11260   8351.74626  12102.47894
+                             other                    12582.71286  10805.04341  14360.38231
+
+                                        Least Squares Means for Effect purpose           
+
+                                                    Difference      Simultaneous 95%
+                                                       Between    Confidence Limits for
+                                     i         j         Means     LSMean(i)-LSMean(j)
+                              --------  --------  ------------  ------------  -----------
+                                     1         2  -1355.868078  -5027.176458  2315.440302
+                                     1         3   1299.942947  -2502.398763  5102.284658
+                                     1         4   1266.785439  -2382.946811  4916.517690
+                                     1         5  -1088.814817  -4694.819434  2517.189799
+                                     2         3   2655.811025   -898.109880  6209.731930
+                                     2         4   2622.653517   -949.332577  6194.639611
+                                     2         5    267.053261  -3294.150388  3828.256910
+                                     3         4    -33.157508  -3821.158028  3754.843012
+                                     3         5  -2388.757764  -6001.507696  1223.992167
+                                     4         5  -2355.600257  -6050.690160  1339.489647
+
+
+                                                   The Jenner System               07:36 Sunday, December 27, 2026    34
+
+                                                   The GLM Procedure
+                                             Least Squares Means          
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                                               H0:LSMean1=
+                                                                 LSMean2
+                                   term      loan_amnt LSMEAN     Pr > |t|
+                                   --------  ----------------  -----------
+                                   36months        12206.1226       0.0819
+                                   60months        10732.8553             
+
+                                  term      loan_amnt LSMEAN   95% Confidence Limits  
+                                  --------  ----------------  -----------  -----------
+                                  36months       12206.12261  11056.54886  13355.69636
+                                  60months       10732.85528   9537.45156  11928.25899
+
+                                          Least Squares Means for Effect term           
+
+                                                    Difference      Simultaneous 95%
+                                                       Between   Confidence Limits for
+                                      i         j        Means    LSMean(i)-LSMean(j)
+                               --------  --------  -----------  -----------  -----------
+                                      1         2  1473.267333  -192.365900  3138.900566
+
