@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-27T00:00:00Z",
+  "_captured_run_id": "r_f7cb08be8827464f96263f48f9628891",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.LOANS has 72 observations and 10 variables.",
+    "NOTE: PROCEDURE TABULATE used",
+    "NOTE: PROCEDURE ANOVA used",
+    "NOTE: PROCEDURE GLM used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
